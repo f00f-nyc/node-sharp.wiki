@@ -38,6 +38,7 @@ becomes:
 ##Error Handling 
 
 Likewise, error handling can be done textually, and be significantly more readable.  In the example above, the proposed method would be:
+
     async FUN(p1, p2) {
        if (a==1 && b==1) {
           return "first case";
